@@ -45,6 +45,7 @@ Daraus folgt die Anforderung: Zu einer abstrakten Leistung gibt es Ausprägungen
 - Qualität: Testfälle je Region und Leistung, Regressionstests bei jeder Regeländerung.
 - Testpflicht: Für jede Anforderung in diesem Katalog wird mindestens ein Test erstellt, der sie nachweist. Jede Anforderung und ihre Tests sind eindeutig einander zugeordnet, sodass sich prüfen lässt, ob alle Anforderungen abgedeckt sind.
 - Barrierefreiheit und möglichst Mehrsprachigkeit.
+• Einsatzgrenzen (Guardrails): Die Anwendung beantwortet ausschließlich Fragen zu Behördenleistungen, Anträgen und Zuständigkeiten. Anfragen außerhalb dieses Zwecks (z. B. Programmieren, allgemeine Wissensfragen) werden höflich abgelehnt, mit Hinweis auf den eigentlichen Zweck. Das System erkennt und blockiert Missbrauchsversuche wie Umgehung der Vorgaben per Prompt-Injektion und schützt sich vor übermäßiger Nutzung. Für die Guardrails gibt es Tests mit Off-Topic- und Missbrauchsanfragen.
 
 6. Offene Entscheidungen
 
