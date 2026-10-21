@@ -1,0 +1,7 @@
+* gebiete (id, ags, name, ebene [Bund/Land/Kreis/Gemeinde], parent_id, version)
+* leistungen (id, name, kategorie, beschreibung)
+* leistungsvarianten (id, leistung_id, gebiet_id, anspruchsregel_id, zustaendigkeit_id, verfahrens_id, abdeckungsstatus [verifiziert/landesebene/unbekannt])
+* anspruchsregeln (id, bedingung [JSON: z. B. {"einkommen_unter": 25000, "kind_alter_unter": 3}], gueltig_ab, gueltig_bis)
+* zustaendigkeiten (id, behoerde_name, behoerde_kontakt, portal_link)
+* verfahren (id, formular_link, unterlagen [JSON-Array], bearbeitungsdauer_tage, schritte [JSON-Array])
+* abhaengigkeiten (id, leistung_a_id, leistung_b_id, reihenfolge [a_muss_vor_b])
